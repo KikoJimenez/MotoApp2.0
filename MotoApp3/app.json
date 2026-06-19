@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Moto App 2.0",
+    "slug": "motoapp20",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1C1C1E"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1C1C1E"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "marca": "Honda",
+    "modelo": "CB 190R",
+    "año": 2021,
+    "precio": 9500000,
+    "kilometraje": 18000,
+    "estado_llantas": "bueno",
+    "color": "Rojo/Negro",
+    "cilindrada": "190cc"
+  },
+  {
+    "id": "2",
+    "marca": "Yamaha",
+    "modelo": "FZ 25",
+    "año": 2020,
+    "precio": 11200000,
+    "kilometraje": 34500,
+    "estado_llantas": "desgastado",
+    "color": "Azul Metálico",
+    "cilindrada": "249cc"
+  },
+  {
+    "id": "3",
+    "marca": "Suzuki",
+    "modelo": "Gixxer 150",
+    "año": 2022,
+    "precio": 8300000,
+    "kilometraje": 7200,
+    "estado_llantas": "bueno",
+    "color": "Negro Mate",
+    "cilindrada": "155cc"
+  },
+  {
+    "id": "4",
+    "marca": "KTM",
+    "modelo": "Duke 200",
+    "año": 2020,
+    "precio": 13800000,
+    "kilometraje": 52000,
+    "estado_llantas": "bueno",
+    "color": "Naranja",
+    "cilindrada": "199cc"
+  },
+  {
+    "id": "5",
+    "marca": "Bajaj",
+    "modelo": "Dominar 400",
+    "año": 2021,
+    "precio": 15500000,
+    "kilometraje": 29000,
+    "estado_llantas": "desgastado",
+    "color": "Azul Aurora",
+    "cilindrada": "373cc"
+  }
+]
